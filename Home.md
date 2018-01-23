@@ -1,0 +1,3 @@
+Welcome to the God-of-War-PS4-icin-k-Tarihi-Onaylandi wiki!
+ Sony God Of War'ın PS4 için Nisan 20'de çıkıcağını duyurdu. Duyuru Playstation bloğundan yapıldı, ayrıca bununla birlikte yeni bir trailer da sunuldu. Odak noktası'nda Kratos'un oğluna avlanmayı öğretmesi var. Atreus, kısıtlama, sorumluluk ve bunların sonucunda doğacak olana karşı hazırlıklı olmasını öğütlüyor, bunların hepsi Kratosun tanrı öldüren (God-slayer) iken zor yoldan öğrendiği deneyimler.
+ İlginçdir ki oğlu Krats'un tanrı olduğunu anlamıyor ve 
